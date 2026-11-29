@@ -1,0 +1,51 @@
+{
+  "unite": "millions de dollars courants par mois",
+  "apprentissage_fin": "2023-12-01",
+  "test_debut": "2024-01-01",
+  "test_fin": "2025-12-01",
+  "nombre_mois_test": 24,
+  "nombre_mois_noel_test": 4,
+  "mae_regression_tous_mois": 143.9081877820017,
+  "mae_regression_noel": 223.36585216110507,
+  "mae_repere_tous_mois": 133.16666666666666,
+  "mae_repere_noel": 231.0,
+  "source_sha256": "de72b1b361f59dfbfa3e90a088642c3fa17ef7b783805124b90a41de13d20951",
+  "backtest_recursif": {
+    "debut": "2022-11-01",
+    "dernier_mois_apprentissage": "2022-10-01",
+    "nombre_annees": 4,
+    "nombre_mois": 8,
+    "mae_regression": 222.07576707624617,
+    "mae_repere_sans_croissance": 265.25,
+    "par_horizon": [
+      {
+        "horizon_noel": 1,
+        "annee": 2022,
+        "mae_modele_millions_usd": 111.29721612688354,
+        "mae_repere_millions_usd": 101.5,
+        "nombre_mois": 2
+      },
+      {
+        "horizon_noel": 2,
+        "annee": 2023,
+        "mae_modele_millions_usd": 183.36257457568308,
+        "mae_repere_millions_usd": 128.5,
+        "nombre_mois": 2
+      },
+      {
+        "horizon_noel": 3,
+        "annee": 2024,
+        "mae_modele_millions_usd": 298.5805780487426,
+        "mae_repere_millions_usd": 240.5,
+        "nombre_mois": 2
+      },
+      {
+        "horizon_noel": 4,
+        "annee": 2025,
+        "mae_modele_millions_usd": 295.06269955367543,
+        "mae_repere_millions_usd": 590.5,
+        "nombre_mois": 2
+      }
+    ]
+  }
+}

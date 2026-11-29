@@ -1,0 +1,22 @@
+{
+  "serie": "MRTSSM45112USN",
+  "titre": "Retail Sales: Hobby, Toy, and Game Stores",
+  "producteur": "U.S. Census Bureau",
+  "diffuseur": "FRED, Federal Reserve Bank of St. Louis",
+  "page_source": "https://fred.stlouisfed.org/series/MRTSSM45112USN",
+  "url_csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSSM45112USN",
+  "telecharge_le_utc": "2026-11-23T13:31:43.463165+00:00",
+  "sha256": "de72b1b361f59dfbfa3e90a088642c3fa17ef7b783805124b90a41de13d20951",
+  "frequence": "mensuelle",
+  "unite": "millions de dollars courants des États-Unis",
+  "correction_saisonniere": "aucune (Not Seasonally Adjusted)",
+  "premier_mois": "1992-01-01",
+  "dernier_mois": "2026-09-01",
+  "observations": 417,
+  "limites": [
+    "Ventes des magasins de loisirs, jouets et jeux, pas seulement des jouets.",
+    "Montants nominaux, non corrigés de l'inflation.",
+    "Novembre et décembre entiers, pas de données quotidiennes.",
+    "Série révisable : les données historiques reflètent la version téléchargée."
+  ]
+}
