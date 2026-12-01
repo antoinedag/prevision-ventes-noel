@@ -118,6 +118,3 @@ La version conservée permet de reproduire les résultats. Une actualisation peu
 
 Relancer ensuite toutes les cellules. Aucun identifiant FRED ni clé API n'est nécessaire pour ce téléchargement CSV. La source, la date d'extraction et l'empreinte SHA-256 figurent dans `data/raw/source.json`.
 
-## Ce qu'il vous reste à personnaliser
-
-Compléter les membres du groupe dans la fiche et le notebook, reformuler les observations avec vos mots et répartir la présentation. Ne pas présenter une corrélation saisonnière comme une preuve que Noël explique à lui seul les ventes.
