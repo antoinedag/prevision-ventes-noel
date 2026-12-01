@@ -24,6 +24,8 @@ Les données et les résultats sont inclus. Aucune clé API ni connexion à FRED
 
 ## Démarrer dans VS Code
 
+Pour une lecture plus courte adaptée au projet B2, ouvrir **`02_ventes_noel_simplifie.ipynb`** et cliquer sur **Exécuter tout** avec le noyau `.venv`. Cette version conserve la méthode et les résultats essentiels en 24 cellules ; ses exports sont enregistrés dans `resultats/simplifie/`. Le notebook `01_ventes_noel.ipynb` conserve les explications détaillées.
+
 1. Ouvrir ce dossier dans VS Code.
 2. Installer les extensions recommandées **Python** et **Jupyter**, si elles ne sont pas déjà présentes.
 3. Ouvrir `01_ventes_noel.ipynb`.
